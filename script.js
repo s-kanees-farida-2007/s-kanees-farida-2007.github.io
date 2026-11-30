@@ -1,76 +1,59 @@
+// Welcome message
+console.log("Welcome to Kanees Farida's Portfolio!");
 
-/* ======================================
-   KANEES FARIDA | PORTFOLIO INTERACTIONS
-   ====================================== */
+// Mobile navigation menu
+const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
 
-// Mobile navigation
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
+if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("open");
+    });
+}
 
-menuToggle.addEventListener("click", () => {
-    const isOpen = navLinks.classList.toggle("open");
-
-    menuToggle.setAttribute("aria-expanded", isOpen);
-    menuToggle.textContent = isOpen ? "✕" : "☰";
-});
-
-// Close mobile menu after selecting a section
+// Close menu after clicking a navigation link
 document.querySelectorAll(".nav-links a").forEach(link => {
     link.addEventListener("click", () => {
-        navLinks.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.textContent = "☰";
+        navLinks?.classList.remove("open");
     });
 });
 
-// Active navigation highlighting
-const sections = document.querySelectorAll("main section[id]");
+// Highlight active navigation link while scrolling
+const sections = document.querySelectorAll("section");
 const navigationLinks = document.querySelectorAll(".nav-links a");
 
-function updateNavigation() {
-    let currentSection = "home";
+window.addEventListener("scroll", () => {
+    let current = "";
 
     sections.forEach(section => {
-        if (window.scrollY >= section.offsetTop - 160) {
-            currentSection = section.id;
+        const sectionTop = section.offsetTop - 120;
+
+        if (window.scrollY >= sectionTop) {
+            current = section.getAttribute("id");
         }
     });
 
     navigationLinks.forEach(link => {
-        link.classList.toggle(
-            "active",
-            link.getAttribute("href") === "#" + currentSection
-        );
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + current) {
+            link.classList.add("active");
+        }
     });
-}
+});
 
-window.addEventListener("scroll", updateNavigation);
-updateNavigation();
-
-// Reveal elements when they enter the screen
+// Reveal sections smoothly when they enter the screen
 const revealElements = document.querySelectorAll(".reveal");
 
-if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add("visible");
-                observer.unobserve(entry.target);
-            }
-        });
-    }, {
-        threshold: 0.12
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
     });
+}, {
+    threshold: 0.12
+});
 
-    revealElements.forEach(element => {
-        observer.observe(element);
-    });
-} else {
-    revealElements.forEach(element => {
-        element.classList.add("visible");
-    });
-}
-
-// Welcome message
-console.log("Welcome to Kanees Farida's Portfolio!");
-console.log("Learning. Building. Innovating.");
+revealElements.forEach(element => observer.observe(element));
