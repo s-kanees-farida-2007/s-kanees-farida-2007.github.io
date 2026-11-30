@@ -2,125 +2,535 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090e1b">
 
-    <title>Kanees Farida | Software Developer Portfolio</title>
+  <title>Kanees Farida | CSE Student & Developer</title>
 
-    <meta name="description" content="Official portfolio of Kanees Farida, Computer Science Engineering student at SRIT, exploring software development and AI.">
+  <meta name="description"
+    content="Explore Kanees Farida's professional portfolio, education, technical skills, projects, certifications and leadership journey.">
 
-    <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- NAVIGATION -->
-    <header>
-        <nav class="navbar">
-            <a href="#home" class="logo">FARIDA<span>.</span></a>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <!-- NAVIGATION -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="brand">KF<span>.</span></a>
 
-    <!-- HOME -->
-    <section id="home" class="hero">
-        <p class="intro">HELLO, WORLD! I'M</p>
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
 
-        <h1>Kanees Farida</h1>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-        <h2>Computer Science Engineering Student</h2>
+  <main>
 
-        <p>
-            Passionate about technology, software development,
-            artificial intelligence and building meaningful solutions.
+    <!-- HERO -->
+    <section class="hero container" id="home">
+
+      <div class="hero-content reveal">
+        <div class="availability">
+          <span class="status-dot"></span>
+          COMPUTER SCIENCE ENGINEERING STUDENT
+        </div>
+
+        <p class="eyebrow">WELCOME TO MY DIGITAL SPACE</p>
+
+        <h1>
+          Hi, I'm<br>
+          <span class="gradient-text">Kanees Farida.</span>
+        </h1>
+
+        <h2>Learning. Building. Innovating.</h2>
+
+        <p class="hero-description">
+          I am a Computer Science Engineering student passionate
+          about software development, artificial intelligence and
+          building meaningful technology-driven solutions.
+          I believe in continuous learning, practical experience
+          and turning ideas into reality.
         </p>
 
-        <a href="#projects" class="btn">Explore My Work</a>
+        <div class="hero-buttons">
+          <a href="#projects" class="button primary">Explore My Work ↗</a>
+          <a href="#about" class="button secondary">Discover My Journey</a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://github.com/s-kanees-farida-2007"
+             target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <span>·</span>
+          <a href="#contact">Get in Touch ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="initial-card">
+          <span class="initial-label">MY IDENTITY</span>
+          <div class="initials">KF<span>.</span></div>
+          <div class="initial-line"></div>
+          <p>Curiosity drives learning.<br>Consistency builds progress.</p>
+          <span class="initial-footer">PORTFOLIO / 2026</span>
+        </div>
+
+        <div class="floating-tag tag-one">01 · DEVELOPMENT</div>
+        <div class="floating-tag tag-two">02 · INNOVATION</div>
+      </div>
+
+      <a class="scroll-indicator" href="#about">SCROLL TO EXPLORE ↓</a>
+    </section>
+
+    <!-- QUICK OVERVIEW -->
+    <section class="overview container">
+      <div class="overview-item">
+        <span>01</span>
+        <h3>Education</h3>
+        <p>B.Tech · CSE · SRIT</p>
+      </div>
+      <div class="overview-item">
+        <span>02</span>
+        <h3>Development</h3>
+        <p>Software & Technology</p>
+      </div>
+      <div class="overview-item">
+        <span>03</span>
+        <h3>Innovation</h3>
+        <p>Projects & Hackathons</p>
+      </div>
+      <div class="overview-item">
+        <span>04</span>
+        <h3>Leadership</h3>
+        <p>CSE-STIC</p>
+      </div>
     </section>
 
     <!-- ABOUT -->
-    <section id="about">
-        <h2>About Me</h2>
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <span class="section-number">01 / ABOUT</span>
+        <h2>A little about <span class="gradient-text">me.</span></h2>
+        <p>My background, interests and the mindset behind my journey.</p>
+      </div>
 
-        <p>
-            I am a Computer Science Engineering student at
-            Srinivasa Ramanujan Institute of Technology (SRIT).
+      <div class="about-grid">
+        <article class="about-main glass reveal">
+          <span class="card-label">MY STORY</span>
+          <h3>A student with curiosity and a drive to create.</h3>
+          <p>
+            I am Kanees Farida, a Computer Science Engineering student
+            at Srinivasa Ramanujan Institute of Technology (SRIT),
+            Anantapur.
+          </p>
+          <p>
+            My journey in technology is driven by curiosity and the
+            desire to develop practical skills. I enjoy exploring
+            programming, understanding how software works and
+            participating in projects and innovation activities.
+          </p>
+          <p>
+            I am continuously working to strengthen my technical
+            foundation, gain practical experience and grow into
+            a capable software development professional.
+          </p>
+        </article>
 
-            I enjoy exploring new technologies, developing projects
-            and continuously improving my technical knowledge.
+        <div class="about-side">
+          <article class="glass info-card reveal">
+            <span class="card-label">CURRENT FOCUS</span>
+            <h3>Building strong fundamentals</h3>
+            <p>Programming, databases, software engineering and practical development.</p>
+          </article>
 
-            My interests include Software Development,
-            Artificial Intelligence and Cybersecurity.
+          <article class="glass info-card reveal">
+            <span class="card-label">AREAS OF INTEREST</span>
+            <div class="tag-list">
+              <span>Software Development</span>
+              <span>Artificial Intelligence</span>
+              <span>Cybersecurity</span>
+              <span>Sustainable Technology</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section container" id="education">
+      <div class="section-heading reveal">
+        <span class="section-number">02 / EDUCATION</span>
+        <h2>My academic <span class="gradient-text">foundation.</span></h2>
+        <p>The engineering journey that shapes my technical growth.</p>
+      </div>
+
+      <article class="education-card glass reveal">
+        <div class="education-top">
+          <span class="education-badge">UNDERGRADUATE EDUCATION</span>
+          <span class="education-date">2025 – PRESENT</span>
+        </div>
+
+        <h3>Bachelor of Technology</h3>
+        <h4>Computer Science and Engineering</h4>
+
+        <p class="institution">
+          Srinivasa Ramanujan Institute of Technology (SRIT)
         </p>
+        <p class="location">Anantapur, Andhra Pradesh, India</p>
+
+        <div class="education-divider"></div>
+
+        <div class="education-details">
+          <div>
+            <span>PROGRAM</span>
+            <strong>B.Tech</strong>
+          </div>
+          <div>
+            <span>DEPARTMENT</span>
+            <strong>Computer Science & Engineering</strong>
+          </div>
+          <div>
+            <span>CURRENT STAGE</span>
+            <strong>II B.Tech · II Semester</strong>
+          </div>
+          <div>
+            <span>ACADEMIC YEAR</span>
+            <strong>2026–2027</strong>
+          </div>
+        </div>
+
+        <div class="academic-focus">
+          <span>ACADEMIC INTERESTS</span>
+          <p>
+            Data Structures · Database Management Systems ·
+            Object-Oriented Programming · Operating Systems ·
+            Software Engineering
+          </p>
+        </div>
+      </article>
     </section>
 
     <!-- SKILLS -->
-    <section id="skills">
-        <h2>Technical Skills</h2>
+    <section class="section container" id="skills">
+      <div class="section-heading reveal">
+        <span class="section-number">03 / TECHNICAL SKILLS</span>
+        <h2>My technical <span class="gradient-text">toolkit.</span></h2>
+        <p>Technologies and concepts I am learning and working with.</p>
+      </div>
 
-        <div class="skill-list">
-            <span>Python - Basic</span>
-            <span>Java - Beginner</span>
-            <span>SQL - Basic</span>
-            <span>HTML - Beginner</span>
-            <span>CSS - Beginner</span>
-            <span>JavaScript - Beginner</span>
+      <div class="skills-grid">
+
+        <article class="glass skill-card reveal">
+          <div class="skill-icon">01</div>
+          <h3>Programming</h3>
+          <div class="skill-list">
+            <span>Python · Basic</span>
+            <span>Java · Beginner</span>
+          </div>
+        </article>
+
+        <article class="glass skill-card reveal">
+          <div class="skill-icon">02</div>
+          <h3>Web Development</h3>
+          <div class="skill-list">
+            <span>HTML · Beginner</span>
+            <span>CSS · Beginner</span>
+            <span>JavaScript · Beginner</span>
+          </div>
+        </article>
+
+        <article class="glass skill-card reveal">
+          <div class="skill-icon">03</div>
+          <h3>Database</h3>
+          <div class="skill-list">
+            <span>SQL · Basic</span>
             <span>DBMS</span>
-        </div>
+          </div>
+        </article>
+
+        <article class="glass skill-card reveal">
+          <div class="skill-icon">04</div>
+          <h3>Core Interests</h3>
+          <div class="skill-list">
+            <span>Software Development</span>
+            <span>Artificial Intelligence</span>
+            <span>Cybersecurity</span>
+          </div>
+        </article>
+
+      </div>
     </section>
 
     <!-- PROJECTS -->
-    <section id="projects">
-        <h2>My Projects</h2>
+    <section class="section container" id="projects">
+      <div class="section-heading reveal">
+        <span class="section-number">04 / PROJECTS</span>
+        <h2>Ideas into <span class="gradient-text">projects.</span></h2>
+        <p>Selected project experiences and practical innovation work.</p>
+      </div>
 
-        <div class="project-card">
-            <h3>VERIBRAND AI</h3>
-            <p>
-                An AI-powered brand governance platform
-                focused on brand information verification.
-            </p>
-        </div>
+      <div class="projects-grid">
 
-        <div class="project-card">
-            <h3>AgriMitra</h3>
-            <p>
-                A smart AI-enabled application designed
-                to support farmers.
-            </p>
-        </div>
+        <article class="glass project-card featured reveal">
+          <div class="project-top">
+            <span class="project-type">AI · BRAND GOVERNANCE</span>
+            <span class="project-index">PROJECT 01</span>
+          </div>
+          <h3>VERIBRAND AI</h3>
+          <p>
+            An AI-powered brand governance platform designed to
+            support brand information verification, consistency
+            and compliance throughout content workflows.
+          </p>
+          <div class="tag-list">
+            <span>Artificial Intelligence</span>
+            <span>Brand Verification</span>
+            <span>Innovation</span>
+          </div>
+          <div class="project-footer">
+            <span>CodeNexus India 2026</span>
+            <span>Featured Project ↗</span>
+          </div>
+        </article>
 
-        <div class="project-card">
-            <h3>FoodRescue</h3>
+        <article class="glass project-card reveal">
+          <div class="project-top">
+            <span class="project-type">AGRICULTURE · TECHNOLOGY</span>
+            <span class="project-index">PROJECT 02</span>
+          </div>
+          <h3>AgriMitra</h3>
+          <p>
+            A farmer-focused application concept developed
+            for the Smart India Hackathon, with an emphasis
+            on useful digital solutions for agriculture.
+          </p>
+          <div class="tag-list">
+            <span>Smart India Hackathon</span>
+            <span>Problem Solving</span>
+          </div>
+          <div class="project-footer">
+            <span>SIH 2026</span>
+            <span>Project Experience</span>
+          </div>
+        </article>
+
+        <article class="glass project-card reveal">
+          <div class="project-top">
+            <span class="project-type">SOCIAL IMPACT · TECHNOLOGY</span>
+            <span class="project-index">PROJECT 03</span>
+          </div>
+          <h3>FoodRescue</h3>
+          <p>
+            A digital solution concept focused on food donation
+            and surplus food management, developed as part
+            of a hackathon project submission.
+          </p>
+          <div class="tag-list">
+            <span>Social Impact</span>
+            <span>Innovation</span>
+          </div>
+          <div class="project-footer">
+            <span>SIH 2026</span>
+            <span>Project Experience</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EXPERIENCE / HACKATHONS -->
+    <section class="section container" id="journey">
+      <div class="section-heading reveal">
+        <span class="section-number">05 / EXPERIENCE</span>
+        <h2>My journey of <span class="gradient-text">growth.</span></h2>
+        <p>Experiences that encourage me to learn beyond academics.</p>
+      </div>
+
+      <div class="timeline">
+
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="glass timeline-card">
+            <span class="timeline-label">2026 · HACKATHON</span>
+            <h3>CodeNexus India</h3>
             <p>
-                A food donation and surplus food management platform.
+              Worked on VERIBRAND AI, a brand-governance
+              platform concept, progressing through the
+              competition rounds.
             </p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="glass timeline-card">
+            <span class="timeline-label">2026 · NATIONAL INNOVATION</span>
+            <h3>Smart India Hackathon</h3>
+            <p>
+              Participated in team B-127 with AgriMitra
+              and FoodRescue project submissions.
+              Contributed to documentation, design,
+              frontend and feature ideas.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="glass timeline-card">
+            <span class="timeline-label">COLLEGE LEADERSHIP</span>
+            <h3>CSE-STIC · Co-President</h3>
+            <p>
+              Contributing to the CSE Sustainable Technology
+              and Innovation Club and its student activities.
+            </p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-dot"></span>
+          <div class="glass timeline-card">
+            <span class="timeline-label">COLLEGE ACTIVITIES</span>
+            <h3>AROHA 2 · Event Coordination</h3>
+            <p>
+              Supported event coordination, participant
+              communication, certificate management
+              and feedback collection.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section container" id="certifications">
+      <div class="section-heading reveal">
+        <span class="section-number">06 / CERTIFICATIONS</span>
+        <h2>Learning beyond <span class="gradient-text">classrooms.</span></h2>
+        <p>Courses and certifications supporting my continuous learning.</p>
+      </div>
+
+      <div class="cert-grid">
+        <article class="glass cert-card reveal">
+          <span class="cert-mark">INFOSYS</span>
+          <h3>Database Management Systems</h3>
+          <p>Infosys certification</p>
+        </article>
+
+        <article class="glass cert-card reveal">
+          <span class="cert-mark">INFOSYS</span>
+          <h3>Fundamentals of Python</h3>
+          <p>Infosys certification</p>
+        </article>
+
+        <article class="glass cert-card reveal">
+          <span class="cert-mark">NPTEL</span>
+          <h3>Public Speaking</h3>
+          <p>NPTEL certification</p>
+        </article>
+
+        <article class="glass cert-card reveal">
+          <span class="cert-mark">NPTEL</span>
+          <h3>Fundamentals of AI</h3>
+          <p>NPTEL certification</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP -->
+    <section class="section container" id="leadership">
+      <div class="section-heading reveal">
+        <span class="section-number">07 / LEADERSHIP</span>
+        <h2>Beyond technical <span class="gradient-text">learning.</span></h2>
+      </div>
+
+      <article class="glass leadership-card reveal">
+        <div>
+          <span class="card-label">STUDENT LEADERSHIP</span>
+          <h3>CSE Sustainable Technology and Innovation Club</h3>
+          <p class="leadership-role">Co-President · CSE-STIC</p>
         </div>
+        <p>
+          Contributing to student engagement, innovation-oriented
+          activities and sustainable technology initiatives.
+          I value collaboration, responsibility and learning
+          through participation.
+        </p>
+      </article>
+    </section>
+
+    <!-- CAREER DIRECTION -->
+    <section class="section container" id="goals">
+      <div class="career-panel reveal">
+        <span class="section-number">08 / CAREER DIRECTION</span>
+        <h2>Focused on becoming a stronger <span class="gradient-text">engineer.</span></h2>
+        <p>
+          My goal is to strengthen my programming fundamentals,
+          develop meaningful software projects, gain industry
+          experience and grow into a capable software development
+          professional.
+        </p>
+        <div class="tag-list">
+          <span>Continuous Learning</span>
+          <span>Software Development</span>
+          <span>Problem Solving</span>
+          <span>Professional Growth</span>
+        </div>
+      </div>
     </section>
 
     <!-- CONTACT -->
-    <section id="contact">
-        <h2>Let's Connect</h2>
+    <section class="section container" id="contact">
+      <div class="contact-panel glass reveal">
+        <span class="section-number">09 / CONTACT</span>
+        <h2>Let's connect and <span class="gradient-text">collaborate.</span></h2>
+        <p>
+          Interested in technology, learning opportunities,
+          collaboration and meaningful projects.
+        </p>
 
-        <p>Interested in technology, collaboration and new opportunities.</p>
-
-        <a href="https://github.com/s-kanees-farida-2007"
-           target="_blank">GitHub Profile</a>
+        <a class="button primary"
+           href="https://github.com/s-kanees-farida-2007"
+           target="_blank" rel="noopener noreferrer">
+          Visit My GitHub ↗
+        </a>
+      </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer>
-        <p>© 2026 Kanees Farida. All Rights Reserved.</p>
-        <p>Designed with passion and purpose.</p>
-    </footer>
+  </main>
 
-    <script src="script.js"></script>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="brand">KF<span>.</span></a>
+      <p>Designed with purpose. Built through continuous learning.</p>
+      <p>© 2026 Kanees Farida. All rights reserved.</p>
+    </div>
+  </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
